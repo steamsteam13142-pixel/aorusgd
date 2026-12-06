@@ -24,6 +24,8 @@ private:
     void buildSidebar();
     void showTab(const QString &tab);
     void rebuildCards();
+    void applyTheme(const QString &theme);
+    void buildThemeSettings(const QString &query);
 
     // Builds the top-level card for a feature (arrow only drawn if it has misc options).
     QWidget *makeFeatureCard(const FeatureInfo &feature, bool forceExpand);
@@ -45,6 +47,7 @@ private:
     QLabel *m_title;
     QLabel *m_count;
     QString m_currentTab;
+    QString m_theme;
     QStringList m_tabs;
     QSet<QString> m_expanded; // expand-key set for manually expanded cards/options (persists across searches)
 };
