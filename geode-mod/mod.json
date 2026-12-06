@@ -1,0 +1,32 @@
+{
+  "geode": "6.1.0",
+  "gd": { "win": "2.2091" },
+  "id": "aorus.menu",
+  "name": "Aorus",
+  "version": "0.1.0",
+  "developer": "Aorus",
+  "description": "Experimental Noclip and FPS controls for Windows.",
+  "settings": {
+    "noclip": {
+      "name": "Noclip",
+      "description": "Experimental: ignore deaths caused by objects in levels. Progress and completions may still be saved.",
+      "type": "bool",
+      "default": false
+    },
+    "fps-bypass": {
+      "name": "FPS Bypass",
+      "description": "Experimental: request the FPS target below. Disable VSync if the frame rate remains capped.",
+      "type": "bool",
+      "default": false
+    },
+    "fps-target": {
+      "name": "FPS target",
+      "description": "Requested frames per second when FPS Bypass is enabled.",
+      "type": "int",
+      "default": 144,
+      "min": 30,
+      "max": 1000,
+      "control": { "input": true, "slider": false }
+    }
+  }
+}
